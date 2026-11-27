@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103e35">
+  <title>Nomes do Brasil | IBGE Data Insights</title>
+  <link rel="stylesheet" href="./src/views/styles.css">
+  <script type="module" src="./src/views/app.js"></script>
+</head>
+<body>
+  <header><div class="wrap brand">IBGE Data Insights <span>Censo 2022</span></div></header>
+  <main class="wrap">
+    <h1>Nomes do Brasil</h1>
+    <p class="intro">Descubra os nomes e sobrenomes mais frequentes em cada estado ou município.</p>
+    <section class="filters" aria-label="Filtros da consulta">
+      <label>Tipo de localidade<select id="tipo"><option value="estados">Estado</option><option value="municipios">Município</option></select></label>
+      <label id="campo-uf" hidden>Estado<select id="uf" disabled></select></label>
+      <label id="rotulo-local"><span id="tipo-local">Estado</span><select id="local" disabled></select></label>
+    </section>
+    <section aria-labelledby="titulo-ranking">
+      <h2 id="titulo-ranking" hidden></h2>
+      <p id="status" role="status">Carregando localidades…</p>
+      <button type="button" id="tentar" hidden>Tentar novamente</button>
+      <div class="rankings" id="rankings"></div>
+    </section>
+  </main>
+  <footer class="wrap">Fonte dos dados · <a href="https://servicodados.ibge.gov.br/api/docs">IBGE — Censo Demográfico 2022</a></footer>
+</body>
+</html>
